@@ -1,0 +1,203 @@
+====================================
+   个人网站添加文件快速指南
+====================================
+
+📂 你现在已经有这些文件夹:
+   assets/
+   ├── avatar/         ← 放头像照片
+   ├── projects/       ← 放项目截图
+   ├── certificates/   ← 放获奖证书图片
+   └── internships/    ← 放实习作品/证明
+
+====================================
+   具体操作步骤
+====================================
+
+1️⃣ 添加头像照片
+   ──────────────
+   步骤:
+   a. 找一张你的证件照或生活照(建议正方形)
+   b. 复制到: assets/avatar/ 文件夹
+   c. 重命名为: avatar.jpg 或 avatar.png
+
+   修改文件:
+   打开 index.html
+   找到:
+   <div class="avatar-placeholder">
+       <span>头像</span>
+   </div>
+
+   改为:
+   <div class="hero-image">
+       <img src="assets/avatar/avatar.jpg" alt="马成宇" class="avatar-img">
+   </div>
+
+
+2️⃣ 添加获奖证书
+   ──────────────
+   步骤:
+   a. 准备证书照片(拍照或扫描)
+   b. 复制到: assets/certificates/ 文件夹
+   c. 建议命名: 证书名称.jpg
+
+   修改文件:
+   打开 certificates.html
+   找到对应的证书卡片,在顶部添加:
+
+   <div class="certificate-image">
+       <img src="assets/certificates/你的证书文件名.jpg" alt="证书名称">
+   </div>
+
+   例如:
+   <div class="certificate-image">
+       <img src="assets/certificates/梧桐杯一等奖.jpg" alt="梧桐杯一等奖">
+   </div>
+
+
+3️⃣ 添加项目截图
+   ──────────────
+   步骤:
+   a. 打开你的项目,截几张好看的截图
+   b. 复制到: assets/projects/ 文件夹
+   c. 建议命名: 项目名称.jpg
+
+   修改文件:
+   打开 portfolio.html
+   找到项目卡片,在图片部分修改:
+
+   原来:
+   <div class="portfolio-image">
+       <div class="image-placeholder">项目图片</div>
+   </div>
+
+   改为:
+   <div class="portfolio-image">
+       <img src="assets/projects/梧桐大数据项目.jpg" alt="项目名称">
+   </div>
+
+
+4️⃣ 添加实习作品
+   ──────────────
+   步骤:
+   a. 准备实习相关的文件(截图、报告、证明等)
+   b. 复制到: assets/internships/ 文件夹
+   c. 可以是图片或PDF文件
+
+   修改文件:
+   打开 portfolio.html
+   在实习卡片的 content 末尾添加:
+
+   <div class="internship-works">
+       <h4>实习作品:</h4>
+       <div class="work-gallery">
+           <a href="assets/internships/文件名.jpg" target="_blank" class="work-link">
+               <span>📄 作品名称</span>
+           </a>
+       </div>
+   </div>
+
+   例如:
+   <div class="internship-works">
+       <h4>实习作品:</h4>
+       <div class="work-gallery">
+           <a href="assets/internships/数据分析报告.pdf" target="_blank" class="work-link">
+               <span>📊 数据分析报告</span>
+           </a>
+           <a href="assets/internships/实习证明.jpg" target="_blank" class="work-link">
+               <span>📋 实习证明</span>
+           </a>
+       </div>
+   </div>
+
+
+5️⃣ 上传简历PDF
+   ──────────────
+   步骤:
+   a. 将简历PDF文件重命名为 resume.pdf
+   b. 放到项目根目录(和index.html同级)或 assets/ 文件夹
+
+   修改文件:
+   在 about.html 和 contact.html 中已有下载按钮,
+   确保链接正确:
+   href="assets/resume.pdf"
+
+====================================
+   实际示例
+====================================
+
+假设你有以下文件要添加:
+
+1. 头像: 我的照片.jpg
+   → 复制到 assets/avatar/avatar.jpg
+
+2. 证书: 梧桐杯一等奖证书.jpg
+   → 复制到 assets/certificates/梧桐杯一等奖.jpg
+
+3. 项目截图: 旅游大数据系统.png
+   → 复制到 assets/projects/旅游大数据系统.png
+
+4. 实习证明: 中移动实习证明.pdf
+   → 复制到 assets/internships/中移动实习证明.pdf
+
+5. 简历: 简终版.pdf
+   → 复制到 assets/resume.pdf
+
+
+然后对应修改HTML文件中的src或href路径即可!
+
+
+====================================
+   常见问题
+====================================
+
+Q: 图片显示不出来怎么办?
+A: 检查:
+   - 文件路径是否正确
+   - 文件名大小写是否一致
+   - 图片格式是否支持(jpg, png, gif)
+
+Q: 如何调整图片大小?
+A: 在img标签中添加style属性:
+   <img src="..." style="width: 100%; height: auto;">
+
+Q: 可以添加视频吗?
+A: 可以! 使用video标签:
+   <video controls width="100%">
+       <source src="assets/projects/demo.mp4" type="video/mp4">
+   </video>
+
+Q: 如何让图片点击放大?
+A: 在img标签添加class:
+   <img src="..." class="clickable-image" alt="...">
+   然后在CSS中已经有了点击放大样式
+
+
+====================================
+   部署到网上
+====================================
+
+最简单的方法 - GitHub Pages:
+
+1. 去 https://github.com 注册账号
+2. 创建新仓库,命名为: portfolio 或 my-website
+3. 点击 "Upload files"
+4. 把整个项目文件夹的所有文件拖进去(包括assets文件夹)
+5. 点击绿色的 "Commit changes" 按钮
+6. 进入仓库设置 -> Pages
+7. 选择 main 分支,点击 Save
+8. 等待几分钟,就会给你一个网址链接
+
+分享这个链接给面试官就可以啦!
+
+
+====================================
+   需要帮助?
+====================================
+
+如果遇到问题:
+1. 查看浏览器控制台(F12)是否有错误
+2. 检查文件路径是否正确
+3. 确保所有必需的文件都已上传
+4. 查看"使用指南.md"获取更详细的说明
+
+祝你顺利! 🎉

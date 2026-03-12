@@ -1,0 +1,173 @@
+====================================
+   实习作品添加示例代码
+====================================
+
+在 portfolio.html 的实习卡片中,
+找到 </div class="internship-content"> 之前,
+添加以下代码:
+
+
+【示例1:添加数据分析报告链接】
+
+<div class="internship-works">
+    <h4>📊 实习作品:</h4>
+    <div class="work-gallery">
+        <a href="assets/internships/OLAP分析报告.pdf" target="_blank" class="work-link">
+            <span>📄 OLAP多维分析报告</span>
+        </a>
+        <a href="assets/internships/客户画像分析.xlsx" target="_blank" class="work-link">
+            <span>📊 客户特征画像数据</span>
+        </a>
+        <a href="assets/internships/数据可视化大屏.png" target="_blank" class="work-link">
+            <span>📈 数据可视化大屏</span>
+        </a>
+    </div>
+</div>
+
+
+【示例2:添加实习证明和评价】
+
+<div class="internship-works">
+    <h4>📋 实习证明:</h4>
+    <div class="work-gallery">
+        <a href="assets/internships/实习证明.pdf" target="_blank" class="work-link">
+            <span>📋 实习证明</span>
+        </a>
+        <a href="assets/internships/优秀作品证书.pdf" target="_blank" class="work-link">
+            <span>🏆 优秀实习作品证书</span>
+        </a>
+    </div>
+</div>
+
+
+【示例3:添加项目代码仓库】
+
+<div class="internship-works">
+    <h4>💻 代码仓库:</h4>
+    <div class="work-gallery">
+        <a href="https://github.com/yourusername/project1" target="_blank" class="work-link">
+            <span>💻 项目代码(GitHub)</span>
+        </a>
+        <a href="https://gitee.com/yourusername/project1" target="_blank" class="work-link">
+            <span>💻 项目代码(Gitee)</span>
+        </a>
+    </div>
+</div>
+
+
+【示例4:完整示例 - 包含所有类型】
+
+<div class="internship-works">
+    <h4>📂 实习相关资源:</h4>
+    <div class="work-gallery">
+        <a href="assets/internships/OLAP分析报告.pdf" target="_blank" class="work-link">
+            <span>📄 OLAP分析报告</span>
+        </a>
+        <a href="assets/internships/实习证明.pdf" target="_blank" class="work-link">
+            <span>📋 实习证明</span>
+        </a>
+        <a href="assets/internships/客户画像数据.xlsx" target="_blank" class="work-link">
+            <span>📊 客户画像数据</span>
+        </a>
+        <a href="https://github.com/yourusername" target="_blank" class="work-link">
+            <span>💻 GitHub仓库</span>
+        </a>
+    </div>
+</div>
+
+
+====================================
+   实际使用步骤
+====================================
+
+1. 准备你的文件:
+   - 分析报告PDF → 复制到 assets/internships/分析报告.pdf
+   - 实习证明PDF → 复制到 assets/internships/实习证明.pdf
+   - 数据文件Excel → 复制到 assets/internships/数据.xlsx
+   - 项目截图PNG → 复制到 assets/internships/截图.png
+
+2. 打开 portfolio.html 文件
+
+3. 找到中移动信息技术有限公司的实习卡片
+
+4. 在 </div class="internship-content"> 之前添加代码
+
+5. 将代码中的文件名改为你实际的文件名
+
+6. 保存文件
+
+7. 在浏览器中刷新页面查看效果
+
+
+====================================
+   文件类型说明
+====================================
+
+支持的文件类型:
+
+📄 PDF文件
+   - 报告、文档、证书
+   - 使用 href="文件路径.pdf"
+
+🖼️ 图片文件
+   - JPG, PNG, GIF, WebP
+   - 使用 href="文件路径.jpg" 或 href="文件路径.png"
+
+📊 数据文件
+   - Excel, CSV
+   - 使用 href="文件路径.xlsx" 或 href="文件路径.csv"
+
+💻 代码仓库
+   - GitHub, Gitee链接
+   - 使用 href="https://github.com/..."
+
+🎬 视频文件
+   - MP4, WebM
+   - 需要使用video标签而不是a标签
+
+
+====================================
+   样式说明
+====================================
+
+已包含的样式:
+
+✓ work-gallery - 作品链接容器(横向排列)
+✓ work-link - 单个作品链接按钮
+✓ hover效果 - 鼠标悬停时变色上移
+✓ 响应式 - 手机端自动换行
+
+无需额外添加CSS,直接使用即可!
+
+
+====================================
+   提示
+====================================
+
+💡 文件命名建议:
+   - 使用英文或拼音
+   - 避免空格和特殊字符
+   - 例如: olap_report.pdf, internship_cert.pdf
+
+💡 如果文件太大:
+   - 压缩图片
+   - 使用在线PDF压缩工具
+   - 考虑上传到网盘,只放链接
+
+💡 保护隐私:
+   - 检查文件中是否包含敏感信息
+   - 可以打码或删除隐私内容
+   - 联系方式用占位符代替
+
+
+====================================
+   完成!
+====================================
+
+按照以上步骤,
+你就可以在网站上展示你的实习作品了!
+
+如果有任何问题,
+请查看"添加文件说明.txt"或"使用指南.md"
+
+加油! 💪

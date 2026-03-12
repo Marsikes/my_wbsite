@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 - [你的名字]</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">我的主页</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html">项目和实习</a></li>
+                <li><a href="certificates.html">获奖证书</a></li>
+                <li><a href="contact.html">联系方式</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页/英雄区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>你好,我是<span class="highlight">马成宇</span></h1>
+                    <p class="hero-subtitle">大数据分析 · 数据科学 · 算法开发</p>
+                    <p class="hero-description">
+                        热爱数据科学,具备扎实的编程与算法基础。专注于大数据分析、机器学习和数据可视化,擅长用数据驱动决策。
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="portfolio.html" class="btn btn-primary">查看项目和实习</a>
+                        <a href="contact.html" class="btn btn-secondary">联系我</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/avatar/avatar.jpg" alt="马成宇" class="avatar-img">
+                </div>
+                </div>
+            </div>
+
+            <!-- 快速导航卡片 -->
+            <div class="quick-nav">
+                <div class="nav-card" onclick="location.href='about.html'">
+                    <div class="nav-card-icon">👤</div>
+                    <h3>关于我</h3>
+                    <p>了解更多关于我的信息</p>
+                </div>
+                <div class="nav-card" onclick="location.href='portfolio.html'">
+                    <div class="nav-card-icon">💼</div>
+                    <h3>项目和实习</h3>
+                    <p>查看我的项目和实习</p>
+                </div>
+                <div class="nav-card" onclick="location.href='certificates.html'">
+                    <div class="nav-card-icon">🏆</div>
+                    <h3>获奖证书</h3>
+                    <p>荣誉与成就展示</p>
+                </div>
+                <div class="nav-card" onclick="location.href='contact.html'">
+                    <div class="nav-card-icon">📞</div>
+                    <h3>联系方式</h3>
+                    <p>与我取得联系</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 马成宇. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

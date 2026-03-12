@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目和实习 - 马成宇</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">我的主页</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html" class="active">项目和实习</a></li>
+                <li><a href="certificates.html">获奖证书</a></li>
+                <li><a href="contact.html">联系方式</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 项目和实习页面 -->
+    <section class="page-section">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">项目和实习</h1>
+                <p class="page-subtitle">项目作品与实习经历</p>
+            </div>
+
+            <!-- 标签切换 -->
+            <div class="portfolio-tabs">
+                <button class="tab-button active" data-tab="projects">项目作品</button>
+                <button class="tab-button" data-tab="internships">实习经历</button>
+            </div>
+
+            <!-- 项目作品部分 -->
+            <div id="projects" class="tab-content active">
+                <div class="portfolio-grid">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="assets/projects/项目图片.jpg" alt="基于梧桐大数据打击旅游乱象项目" class="clickable-image" onclick="openCertificateModal('assets/projects/项目图片.jpg')">
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">大数据分析</div>
+                            <h3>基于梧桐大数据打击旅游"乱象"</h3>
+                            <p class="portfolio-desc">
+                                针对云南旅游市场存在的强制消费、交通拥堵等乱象,利用中国移动梧桐大数据及政府开放数据构建智能分析与预测系统。
+                                主导数据预处理与特征工程,融合多维特征,采用随机森林算法实现精准分类。
+                            </p>
+                            <div class="portfolio-tags">
+                                <span>Python</span>
+                                <span>随机森林</span>
+                                <span>PyEcharts</span>
+                                <span>数据分析</span>
+                            </div>
+                            <div class="portfolio-meta">
+                                <span class="meta-item">📅 2023.9-2023.12</span>
+                                <span class="meta-item">👤 项目负责人</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <span class="meta-item" style="font-size:0.9rem;">🏆 中国移动"梧桐杯"省级一等奖</span>
+                                <a href="https://mp.weixin.qq.com/s/bznyhegY7liISwprEs_vRg" target="_blank" rel="noopener noreferrer" class="portfolio-link">
+                                    📱 查看公众号报道
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 实习经历部分 -->
+            <div id="internships" class="tab-content">
+                <div class="internship-list">
+                    <div class="internship-card">
+                        <div class="internship-header">
+                            <div class="internship-company">
+                                <div class="company-logo">
+                                    <img src="assets/internships/公司logo.png" alt="中国移动logo">
+                                </div>
+                                <div class="company-info">
+                                    <h3>中移动信息技术有限公司</h3>
+                                    <p class="company-location">广州</p>
+                                </div>
+                            </div>
+                            <div class="internship-period">
+                                <span class="period-badge">2024.7 - 2024.9</span>
+                                <span class="duration-badge">2个月</span>
+                            </div>
+                        </div>
+                        <div class="internship-content">
+                            <div class="internship-position">
+                                <span class="position-tag">大数据分析实习生</span>
+                            </div>
+                            <p class="internship-desc">
+                                使用中国移动企业级大数据平台,针对电信业务海量数据,研究交互式OLAP技术在企业经营分析中的落地应用。
+                            </p>
+                            <div class="internship-achievements">
+                                <h4>主要成果:</h4>
+                                <ul>
+                                    <li>使用Hadoop、Spark SQL对TB级用户账单、信令数据进行ETL清洗与整合,构建企业级数据仓库维度模型</li>
+                                    <li>基于Kylin/ClickHouse构建OLAP Cube,实现按月客户规模趋势、分地市消费水平等多维度自助分析</li>
+                                    <li>将复杂查询响应时间从分钟级优化至秒级</li>
+                                    <li>牵头完成客户特征画像模块,融合基本属性、消费行为等50+标签</li>
+                                    <li>通过Python Matplotlib/Seaborn进行可视化输出</li>
+                                    <li>实习期间产出的分析案例被采纳,作品获评"优秀实习作品"</li>
+                                </ul>
+                            </div>
+                            <div class="internship-tech">
+                                <h4>技术栈:</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Hadoop</span>
+                                    <span class="tech-tag">Spark SQL</span>
+                                    <span class="tech-tag">Kylin</span>
+                                    <span class="tech-tag">ClickHouse</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Matplotlib</span>
+                                    <span class="tech-tag">Seaborn</span>
+                                </div>
+                            </div>
+                            <div class="internship-skills">
+                                <h4>技能提升:</h4>
+                                <div class="skill-items">
+                                    <span class="skill-item">大数据处理</span>
+                                    <span class="skill-item">OLAP多维分析</span>
+                                    <span class="skill-item">数据仓库建模</span>
+                                    <span class="skill-item">ETL流程优化</span>
+                                </div>
+                            </div>
+
+                            <div class="internship-works">
+                                <h4>实习相关文件:</h4>
+                                <div class="work-gallery">
+                                    <a href="javascript:void(0)" onclick="openCertificateModal('assets/internships/实习证明.pdf')" class="work-link">
+                                        <span>📄</span> 实习证明
+                                    </a>
+                                    <a href="javascript:void(0)" onclick="openCertificateModal('assets/internships/实习作品.pdf')" class="work-link">
+                                        <span>💼</span> 实习作品
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 证书弹窗 -->
+    <div class="certificate-modal" id="certificateModal">
+        <div class="modal-overlay" onclick="closeCertificateModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeCertificateModal()">&times;</button>
+            <div class="modal-body">
+                <iframe id="certificate-frame" class="certificate-frame"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 马成宇. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

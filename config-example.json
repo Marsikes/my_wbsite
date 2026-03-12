@@ -1,0 +1,104 @@
+{
+  "personalInfo": {
+    "name": "张三",
+    "title": "全栈开发工程师",
+    "subtitle": "热爱技术,专注于创造优雅而高效的解决方案",
+    "email": "your-email@example.com",
+    "phone": "+86 138-xxxx-xxxx",
+    "location": "北京,中国",
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername"
+  },
+  "about": {
+    "introduction": "我是一名热爱技术的全栈开发工程师,拥有5年的软件开发经验。擅长使用现代Web技术栈构建高质量的应用程序。对新技术充满热情,持续学习和探索最佳实践。",
+    "education": [
+      {
+        "school": "北京大学",
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "graduation": "2018年6月"
+      },
+      {
+        "school": "清华大学",
+        "major": "软件工程",
+        "degree": "硕士",
+        "graduation": "2021年6月"
+      }
+    ],
+    "experience": [
+      {
+        "company": "字节跳动",
+        "position": "高级前端工程师",
+        "period": "2021年7月 - 至今"
+      },
+      {
+        "company": "阿里巴巴",
+        "position": "前端开发工程师",
+        "period": "2018年7月 - 2021年6月"
+      }
+    ],
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue.js",
+      "Node.js",
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "Git",
+      "AWS",
+      "MySQL",
+      "MongoDB"
+    ]
+  },
+  "portfolio": [
+    {
+      "title": "电商平台管理系统",
+      "description": "基于React和Node.js开发的电商平台后台管理系统,包含商品管理、订单处理、数据分析等功能。优化了用户体验,提高了50%的操作效率。",
+      "technologies": ["React", "Node.js", "MongoDB", "Redis"],
+      "link": "https://github.com/yourusername/project1",
+      "image": "assets/project1.jpg"
+    },
+    {
+      "title": "智能客服系统",
+      "description": "集成AI技术的智能客服系统,能够自动识别用户意图并提供精准解答。支持多渠道接入,包括网站、微信、APP等。",
+      "technologies": ["Python", "TensorFlow", "Flask", "Vue.js"],
+      "link": "https://github.com/yourusername/project2",
+      "image": "assets/project2.jpg"
+    },
+    {
+      "title": "实时协作文档平台",
+      "description": "类似于Google Docs的实时协作文档编辑平台,支持多人同时编辑、版本控制、评论讨论等功能。使用WebSocket实现实时同步。",
+      "technologies": ["TypeScript", "React", "Socket.io", "PostgreSQL"],
+      "link": "https://github.com/yourusername/project3",
+      "image": "assets/project3.jpg"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "AWS认证解决方案架构师",
+      "date": "2023年",
+      "description": "通过AWS专业级认证考试,具备设计和部署可扩展、高可用AWS解决方案的能力。",
+      "icon": "☁️"
+    },
+    {
+      "title": "PMP项目管理专业人士",
+      "date": "2022年",
+      "description": "获得PMP认证,掌握国际标准的项目管理方法和最佳实践。",
+      "icon": "📊"
+    },
+    {
+      "title": "全国计算机技术与软件专业技术资格(高级)",
+      "date": "2021年",
+      "description": "通过高级软件设计师资格考试,具备系统分析和架构设计能力。",
+      "icon": "🎯"
+    },
+    {
+      "title": "全国大学生创新创业大赛一等奖",
+      "date": "2018年",
+      "description": "带领团队开发创新项目,获得全国一等奖。项目涉及人工智能和物联网技术。",
+      "icon": "🏆"
+    }
+  ]
+}
